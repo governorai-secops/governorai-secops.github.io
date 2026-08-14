@@ -1,14 +1,16 @@
-Jordan’s Grove
-==============
+Jordan’s Grove — no admin
+=========================
 
-Do not install Electron, npm, or Homebrew.
+On her laptop, do ONE of these:
 
-Play:
-  https://governorai-secops.github.io/
+1. Safari or Chrome → paste:
 
-That’s it. Safari or Chrome. Opens on Rex.
+     https://governorai-secops.github.io/
 
-iPad: same link → Share → Add to Home Screen.
+   No password. No install.
 
-Parents: tap Parents → 4-digit code → lock.
-AirPlay: Control Center → Screen Mirroring.
+2. If that site is blocked:
+   Unzip the folder → double-click index.html
+   (not the .command file, not Terminal)
+
+That’s the whole thing.

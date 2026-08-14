@@ -64,7 +64,7 @@ function load() {
   try {
     const raw = JSON.parse(localStorage.getItem(SAVE) || "{}");
     return {
-      current: raw.current || null,
+      current: raw.current || "rex",
       stars: Object.fromEntries(ORDER.map((id) => [id, raw.stars?.[id] || 0])),
       pin: raw.pin || "",
       locked: !!raw.locked,
@@ -73,11 +73,11 @@ function load() {
     };
   } catch {
     return {
-      current: null,
+      current: "rex",
       stars: Object.fromEntries(ORDER.map((id) => [id, 0])),
       pin: "",
       locked: false,
-      petLine: "Hi Jordan. I’m Dot. Pick a friend.",
+      petLine: "Hi Jordan. Let’s find letters on the keys.",
       petMood: "talk",
     };
   }
@@ -482,6 +482,6 @@ setInterval(() => {
 
 render();
 
-if ("serviceWorker" in navigator) {
+if ("serviceWorker" in navigator && location.protocol !== "file:") {
   navigator.serviceWorker.register("./sw.js").catch(() => {});
 }
