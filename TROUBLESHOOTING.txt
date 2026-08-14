@@ -1,0 +1,15 @@
+iPad / iPhone
+-------------
+Electron cannot run on iPad.
+
+Home screen app:
+Safari → Share → Add to Home Screen → open the Jordan icon.
+
+Add to Home Screen is greyed out:
+You must be in Safari (not Chrome) on the iPad.
+
+It still shows the Safari bar:
+You opened the page in Safari instead of the home-screen icon.
+
+Real Xcode app:
+See OPEN-ON-IPAD.txt. Needs a Mac + Xcode + your Apple ID.

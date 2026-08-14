@@ -1,0 +1,30 @@
+Jordan’s Grove — office Mac
+===========================
+
+AirDrop is not needed.
+
+1. Copy this WHOLE folder to the other Mac
+   (USB stick, iCloud Drive, email, Slack, or a shared folder).
+
+2. Double-click:
+
+     Open Jordans Grove.command
+
+   If macOS says it can’t be opened:
+   Right-click the file → Open → Open.
+
+3. Safari or Chrome opens the game. Leave the small Terminal
+   window open while you play.
+
+Parents
+-------
+Tap Parents (top right) → set a 4-digit code → lock full screen.
+Then AirPlay: Control Center → Screen Mirroring → pick the TV.
+
+Unlock with the same code.
+Forgot it? Parents → Help.
+
+Do not delete the grove folder. The pictures live there.
+
+If something’s wrong, open TROUBLESHOOTING.txt
+(or tap Parents → Help in the game).
