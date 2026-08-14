@@ -1,39 +1,6 @@
-Jordan’s Grove — iPad / iPhone
-==============================
+Do not install Electron, npm, or Homebrew.
 
-Electron is a Mac / Windows wrapper. It cannot run on iPad or iPhone.
-This folder is the iPad version: a home-screen app (PWA), plus an Xcode path.
+Open:
+  https://governorai-secops.github.io/
 
-A. Fastest — home screen app (no App Store)
--------------------------------------------
-1. Get the game into Safari on the iPad
-   (open the same page you use on the Mac, or a link you emailed).
-2. Tap Share (square with an up arrow).
-3. Tap Add to Home Screen.
-4. Tap Add. A Jordan icon appears.
-5. Open that icon. It runs full screen like an app.
-   No Safari chrome. Parent lock still works.
-
-B. Real iOS app in Xcode (your Mac)
------------------------------------
-Needs Xcode and a free Apple ID.
-
-1. Copy this Jordan-Grove folder to the Mac.
-2. In Terminal, inside the folder:
-
-   npm init -y
-   npm install @capacitor/core @capacitor/cli @capacitor/ios
-   npx cap add ios
-   npx cap sync ios
-   npx cap open ios
-
-3. In Xcode: pick your iPad → Play.
-   First time: sign with your Apple ID (Signing & Capabilities).
-
-App Store / TestFlight needs a paid Apple Developer account.
-I cannot ship a signed .ipa from here.
-
-C. Why not Electron?
---------------------
-Electron = Chromium on a desktop. iPad does not allow that.
-Capacitor / home-screen app is the same web game in an iOS shell.
+iPad: Safari → Share → Add to Home Screen.

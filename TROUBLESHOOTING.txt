@@ -1,15 +1,8 @@
-iPad / iPhone
--------------
-Electron cannot run on iPad.
+You do not need Electron, npm, or Homebrew.
 
-Home screen app:
-Safari → Share → Add to Home Screen → open the Jordan icon.
+Just open:
+  https://governorai-secops.github.io/
 
-Add to Home Screen is greyed out:
-You must be in Safari (not Chrome) on the iPad.
-
-It still shows the Safari bar:
-You opened the page in Safari instead of the home-screen icon.
-
-Real Xcode app:
-See OPEN-ON-IPAD.txt. Needs a Mac + Xcode + your Apple ID.
+If the link won’t load: same Wi‑Fi, try Safari.
+Forgot parent code: Parents → Help → I forgot the code.
+TV: Control Center → Screen Mirroring. Same Wi‑Fi.

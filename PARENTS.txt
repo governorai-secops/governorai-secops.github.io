@@ -1,30 +1,14 @@
-Jordan’s Grove — office Mac
-===========================
+Jordan’s Grove
+==============
 
-AirDrop is not needed.
+Do not install Electron, npm, or Homebrew.
 
-1. Copy this WHOLE folder to the other Mac
-   (USB stick, iCloud Drive, email, Slack, or a shared folder).
+Play:
+  https://governorai-secops.github.io/
 
-2. Double-click:
+That’s it. Safari or Chrome. Opens on Rex.
 
-     Open Jordans Grove.command
+iPad: same link → Share → Add to Home Screen.
 
-   If macOS says it can’t be opened:
-   Right-click the file → Open → Open.
-
-3. Safari or Chrome opens the game. Leave the small Terminal
-   window open while you play.
-
-Parents
--------
-Tap Parents (top right) → set a 4-digit code → lock full screen.
-Then AirPlay: Control Center → Screen Mirroring → pick the TV.
-
-Unlock with the same code.
-Forgot it? Parents → Help.
-
-Do not delete the grove folder. The pictures live there.
-
-If something’s wrong, open TROUBLESHOOTING.txt
-(or tap Parents → Help in the game).
+Parents: tap Parents → 4-digit code → lock.
+AirPlay: Control Center → Screen Mirroring.
